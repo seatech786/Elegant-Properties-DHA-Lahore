@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elegant Properties | Best Construction Company in DHA Lahore</title>
+<meta name="description" content="Best construction company in DHA Lahore. Elegant Properties offers grey structure, turnkey construction and property sales across DHA, Bahria Town and Lake City.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1A1208;--ink2:#2D2010;--gold:#B8860B;--gold2:#D4A017;
+  --gold-pale:#FDF8ED;--gold-pale2:#F0E4C4;--cream:#FEFCF5;
+  --cream2:#F8F3E3;--slate:#6B5E4A;--slate2:#9C8B72;
+  --white:#FFFFFF;--border:rgba(184,134,11,0.22)
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden;line-height:1.7}
+a{color:inherit;text-decoration:none}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-track{background:var(--cream2)}::-webkit-scrollbar-thumb{background:var(--gold)}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;width:100%;z-index:500;height:68px;background:rgba(26,18,8,0.97);backdrop-filter:blur(14px);border-bottom:1px solid rgba(184,134,11,0.2);display:flex;align-items:center;justify-content:space-between;padding:0 5vw}
+.nav-brand{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--white);letter-spacing:0.02em;flex-shrink:0}
+.nav-brand span{color:var(--gold2)}
+.nav-links{display:flex;align-items:center;gap:2rem;list-style:none}
+.nav-links a{color:rgba(255,255,255,0.6);font-size:0.72rem;letter-spacing:0.13em;text-transform:uppercase;transition:color 0.22s;font-weight:500}
+.nav-links a:hover{color:var(--gold2)}
+.nav-cta{background:var(--gold)!important;color:var(--ink)!important;padding:0.48rem 1.15rem;font-weight:700!important;display:inline-flex!important;align-items:center;gap:0.45rem}
+.nav-cta:hover{background:var(--gold2)!important}
+.hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;background:none;border:none;cursor:pointer;padding:6px}
+.hamburger span{display:block;width:22px;height:2px;background:var(--white);border-radius:2px;transition:all 0.28s;transform-origin:center}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0;transform:scaleX(0)}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mob-overlay{display:none;position:fixed;top:68px;left:0;right:0;bottom:0;z-index:400;background:rgba(26,18,8,0.98);flex-direction:column;align-items:center;justify-content:center;gap:2rem;padding:2rem}
+.mob-overlay.open{display:flex}
+.mob-overlay a{color:rgba(255,255,255,0.78);font-size:1.1rem;letter-spacing:0.1em;text-transform:uppercase;font-weight:500;transition:color 0.2s}
+.mob-overlay a:hover{color:var(--gold2)}
+.mob-cta-btn{background:var(--gold);color:var(--ink)!important;padding:0.85rem 2.5rem;font-weight:700!important;margin-top:0.5rem}
+
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;font-family:'Outfit',sans-serif;font-size:0.76rem;letter-spacing:0.14em;text-transform:uppercase;font-weight:600;cursor:pointer;transition:all 0.25s;padding:0.85rem 1.9rem;white-space:nowrap;border:none}
+.btn-gold{background:var(--gold);color:var(--ink)}
+.btn-gold:hover{background:var(--gold2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(184,134,11,0.35)}
+.btn-ghost-light{background:transparent;color:rgba(255,255,255,0.82);border:1px solid rgba(255,255,255,0.3)}
+.btn-ghost-light:hover{border-color:var(--gold2);color:var(--gold2)}
+.btn-dark{background:var(--ink);color:var(--gold2)}
+.btn-dark:hover{background:var(--ink2)}
+.btn-ghost-dark{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn-ghost-dark:hover{background:var(--ink);color:var(--gold2)}
+
+/* HERO */
+.hero{min-height:100vh;background:var(--ink);display:flex;align-items:center;padding:110px 5vw 80px;position:relative;overflow:hidden}
+.hero-bg-text{position:absolute;right:-2%;bottom:-5%;font-family:'Cormorant Garamond',serif;font-size:clamp(8rem,18vw,22rem);font-weight:700;color:rgba(184,134,11,0.04);line-height:1;pointer-events:none;user-select:none;white-space:nowrap}
+.hero-line{position:absolute;left:0;top:0;width:4px;height:100%;background:linear-gradient(to bottom,transparent,var(--gold),transparent)}
+.hero-dots{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(184,134,11,0.1) 1px,transparent 1px);background-size:36px 36px;mask-image:radial-gradient(ellipse 60% 80% at 85% 50%,black 0%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse 60% 80% at 85% 50%,black 0%,transparent 70%)}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1fr 380px;gap:4rem;align-items:center;width:100%;max-width:1200px;margin:0 auto}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:0.75rem;font-size:0.66rem;letter-spacing:0.26em;text-transform:uppercase;color:var(--gold2);font-weight:600;margin-bottom:1.5rem}
+.hero-eyebrow::before{content:'';width:24px;height:1px;background:var(--gold2)}
+.hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(2.6rem,4.8vw,4.4rem);font-weight:700;line-height:1.06;color:var(--white);margin-bottom:1.4rem}
+.hero h1 em{font-style:italic;color:var(--gold2);font-weight:400;display:block}
+.hero-body{font-size:0.96rem;line-height:1.82;color:rgba(255,255,255,0.52);font-weight:300;max-width:520px;margin-bottom:2.2rem}
+.hero-body a{color:var(--gold2);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(184,134,11,0.5)}
+.hero-body a:hover{text-decoration-color:var(--gold2)}
+.hero-btns{display:flex;gap:0.9rem;flex-wrap:wrap}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(184,134,11,0.15);border:1px solid rgba(184,134,11,0.15);margin-top:2.8rem}
+.hstat{background:rgba(255,255,255,0.03);padding:1.2rem;text-align:center}
+.hstat .hn{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:var(--gold2);line-height:1;display:block}
+.hstat .hl{font-size:0.62rem;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-top:0.2rem;display:block}
+.hero-panel{background:rgba(255,255,255,0.04);border:1px solid rgba(184,134,11,0.2);padding:2rem}
+.panel-head{font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold2);font-weight:600;margin-bottom:1.4rem;display:flex;align-items:center;gap:0.6rem}
+.panel-head::after{content:'';flex:1;height:1px;background:var(--border)}
+.svc-row{display:flex;align-items:flex-start;gap:0.9rem;padding:0.95rem 0;border-bottom:1px solid rgba(255,255,255,0.06);transition:padding-left 0.2s}
+.svc-row:last-child{border-bottom:none}
+.svc-row:hover{padding-left:4px}
+.svc-icon{width:36px;height:36px;background:rgba(184,134,11,0.1);border:1px solid rgba(184,134,11,0.2);display:flex;align-items:center;justify-content:center;font-size:0.9rem;flex-shrink:0}
+.svc-name{font-size:0.86rem;color:var(--white);font-weight:500;line-height:1.2}
+.svc-sub{font-size:0.64rem;color:rgba(255,255,255,0.3);margin-top:2px}
+
+/* SECTIONS */
+.sec{padding:88px 5vw}
+.sec-dark{background:var(--ink2)}
+.sec-cream{background:var(--cream)}
+.sec-cream2{background:var(--cream2)}
+.sec-white{background:var(--white)}
+
+/* TYPOGRAPHY — matching article heading levels exactly */
+.eyebrow{font-size:0.64rem;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:0.75rem;display:inline-flex;align-items:center;gap:0.6rem}
+.eyebrow::before{content:'';width:16px;height:1px;background:var(--gold);flex-shrink:0}
+.sec-dark .eyebrow{color:var(--gold2)}
+
+/* H2 — ## headings */
+.h2{font-family:'Cormorant Garamond',serif;font-size:clamp(1.9rem,3.2vw,2.8rem);font-weight:700;line-height:1.15;color:var(--ink);margin:0 0 1rem}
+.sec-dark .h2{color:var(--white)}
+
+/* H3 — ### headings */
+.h3{font-family:'Cormorant Garamond',serif;font-size:clamp(1.35rem,2vw,1.7rem);font-weight:700;color:var(--ink);margin:2.2rem 0 0.7rem;line-height:1.2}
+.sec-dark .h3{color:var(--white)}
+
+/* H4 — #### headings */
+.h4{font-size:0.96rem;font-weight:700;color:var(--ink);margin:1.6rem 0 0.5rem;letter-spacing:0.02em}
+.sec-dark .h4{color:var(--gold2)}
+
+/* Body paragraphs */
+.p{font-size:0.93rem;color:var(--slate);line-height:1.82;margin-bottom:0.9rem}
+.sec-dark .p{color:rgba(255,255,255,0.48)}
+
+/* Bullet list — article style */
+.ul{list-style:none;margin:0.5rem 0 1.2rem;display:flex;flex-direction:column;gap:0.4rem}
+.ul li{display:flex;gap:0.75rem;font-size:0.9rem;color:var(--slate);line-height:1.7}
+.ul li::before{content:'';width:6px;height:6px;min-width:6px;background:var(--gold);border-radius:50%;margin-top:0.58rem}
+.sec-dark .ul li{color:rgba(255,255,255,0.5)}
+
+/* Quick links list */
+.ql{list-style:none;display:flex;flex-direction:column;gap:0.35rem;margin:0.5rem 0}
+.ql li{font-size:0.86rem;color:var(--slate);display:flex;gap:0.6rem}
+.ql li::before{content:'→';color:var(--gold);font-size:0.8rem}
+
+/* LAYOUT SPLITS */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:start;margin-top:2.5rem}
+.two-col-rev{display:grid;grid-template-columns:1fr 1fr;gap:4.5rem;align-items:start;margin-top:2.5rem}
+
+/* DIFF CARDS (Quality / On-Time / Tailored) */
+.diff-cards{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--gold-pale2);border:1px solid var(--gold-pale2);margin-top:1.8rem}
+.diff-card{background:var(--white);padding:1.8rem}
+.diff-card .dh{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:700;color:var(--ink);margin-bottom:0.5rem}
+.diff-card .dp{font-size:0.82rem;color:var(--slate);line-height:1.65}
+.diff-card.gold{background:var(--gold)}
+.diff-card.gold .dh{color:var(--ink)}
+.diff-card.gold .dp{color:rgba(26,18,8,0.62)}
+
+/* COST TABLE */
+.cost-wrap{background:var(--ink)}
+.cost-head{background:var(--gold);padding:1.4rem 2rem}
+.cost-head .ch{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:var(--ink);margin:0 0 0.2rem}
+.cost-head .cs{font-size:0.78rem;color:rgba(26,18,8,0.6)}
+table{width:100%;border-collapse:collapse}
+thead th{font-size:0.62rem;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.3);font-weight:600;padding:0.9rem 1.4rem;text-align:left;border-bottom:1px solid rgba(184,134,11,0.15)}
+tbody tr{border-bottom:1px solid rgba(184,134,11,0.1);transition:background 0.2s}
+tbody tr:last-child{border-bottom:none}
+tbody tr:hover{background:rgba(184,134,11,0.05)}
+tbody td{padding:1rem 1.4rem;font-size:0.86rem;color:rgba(255,255,255,0.72)}
+tbody td:first-child{font-family:'Cormorant Garamond',serif;font-size:1rem;color:var(--gold2);font-weight:600}
+.table-note{padding:1.1rem 1.4rem;font-size:0.75rem;color:rgba(255,255,255,0.3);border-top:1px solid rgba(184,134,11,0.1);line-height:1.6}
+.table-cta-row{background:var(--ink2);padding:1.3rem 1.6rem;border-top:1px solid rgba(184,134,11,0.12);display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.table-cta-row span{font-size:0.82rem;color:rgba(255,255,255,0.38)}
+
+/* PROPERTIES */
+.prop-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1.4rem;margin-top:2rem}
+.prop-card{background:var(--white);border:1px solid var(--gold-pale2);transition:all 0.3s;overflow:hidden}
+.prop-card:hover{transform:translateY(-4px);box-shadow:0 14px 36px rgba(26,18,8,0.1);border-color:var(--gold)}
+.prop-top{background:var(--ink);padding:1.8rem;position:relative;overflow:hidden}
+.prop-top::before{content:attr(data-sz);font-family:'Cormorant Garamond',serif;font-size:5rem;font-weight:700;color:rgba(184,134,11,0.06);position:absolute;right:-0.4rem;bottom:-0.5rem;line-height:1;pointer-events:none}
+.prop-badge{display:inline-block;font-size:0.56rem;letter-spacing:0.16em;text-transform:uppercase;font-weight:700;padding:0.2rem 0.55rem;background:var(--gold);color:var(--ink);margin-bottom:0.7rem}
+.prop-top h3{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:600;color:var(--white);line-height:1.35;margin:0}
+.prop-body{padding:1.2rem 1.8rem}
+.prop-price{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--gold);display:block;margin-bottom:0.3rem}
+.prop-desc{font-size:0.8rem;color:var(--slate);margin:0}
+
+/* COMPANIES */
+.co-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;margin-top:2rem}
+.co-card{background:var(--white);border:1px solid var(--gold-pale2);padding:1.8rem;transition:all 0.26s}
+.co-card:hover{border-color:var(--gold);box-shadow:0 6px 24px rgba(184,134,11,0.1)}
+.co-tag{font-size:0.58rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:0.6rem;display:block}
+.co-card .ch{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:700;color:var(--ink);margin:0 0 0.5rem}
+.co-card .cp{font-size:0.82rem;color:var(--slate);line-height:1.65;margin:0}
+
+/* ZONES */
+.zone-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--gold-pale2);border:1px solid var(--gold-pale2);margin-top:1.8rem}
+.zone-card{background:var(--white);padding:1.6rem;transition:background 0.25s}
+.zone-card:hover{background:var(--gold-pale)}
+.zone-card .zh{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:700;color:var(--ink);margin-bottom:0.4rem}
+.zone-card .zp{font-size:0.8rem;color:var(--slate);line-height:1.6;margin:0}
+.zone-card.dark{background:var(--ink)}
+.zone-card.dark .zh{color:var(--gold2)}
+.zone-card.dark .zp{color:rgba(255,255,255,0.38)}
+
+/* PAYMENT */
+.payment-box{background:var(--ink);padding:2.5rem}
+.pt{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:var(--white);margin-bottom:0.4rem}
+.ps{font-size:0.82rem;color:rgba(255,255,255,0.38);margin-bottom:2rem;line-height:1.6}
+.milestones{display:flex;flex-direction:column;gap:0}
+.milestone{display:flex;align-items:center;gap:1.2rem;padding:1rem 0;border-bottom:1px solid rgba(184,134,11,0.12)}
+.milestone:last-child{border-bottom:none}
+.mpct{font-family:'Cormorant Garamond',serif;font-size:1.8rem;font-weight:700;color:var(--gold2);flex-shrink:0;width:60px;line-height:1}
+.mlabel{font-size:0.84rem;color:rgba(255,255,255,0.7);font-weight:500}
+.mdesc{font-size:0.72rem;color:rgba(255,255,255,0.32);margin-top:2px}
+
+/* MATERIAL BOXES */
+.mat-box{background:var(--gold-pale);border:1px solid var(--border);padding:1.8rem;margin-bottom:1.2rem}
+.mat-box .mh{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:700;color:var(--ink);margin-bottom:0.5rem}
+.mat-box .mp{font-size:0.86rem;color:var(--slate);line-height:1.72;margin:0}
+
+/* MID CTA */
+.mid-cta{background:var(--gold);padding:4rem 5vw}
+.mid-inner{display:flex;align-items:center;justify-content:space-between;gap:2.5rem;max-width:1100px;flex-wrap:wrap}
+.mid-ey{font-size:0.62rem;letter-spacing:0.22em;text-transform:uppercase;color:rgba(26,18,8,0.55);font-weight:700;margin-bottom:0.5rem;display:flex;align-items:center;gap:0.5rem}
+.mid-ey::before{content:'';width:14px;height:1px;background:rgba(26,18,8,0.4)}
+.mid-cta .mh{font-family:'Cormorant Garamond',serif;font-size:clamp(1.5rem,2.8vw,2.2rem);font-weight:700;color:var(--ink);line-height:1.2;margin-bottom:0.4rem}
+.mid-cta .mp{font-size:0.87rem;color:rgba(26,18,8,0.55);line-height:1.7}
+.mid-btns{display:flex;flex-direction:column;gap:0.7rem;min-width:190px;flex-shrink:0}
+
+/* TESTIMONIAL */
+.testimonial{background:var(--ink2);padding:4rem 5vw}
+.test-inner{max-width:780px;margin:0 auto;text-align:center}
+.test-stars{font-size:1.1rem;color:var(--gold2);letter-spacing:0.2rem;margin-bottom:1.5rem;display:block}
+.test-quote{font-family:'Cormorant Garamond',serif;font-size:clamp(1.2rem,2.5vw,1.8rem);font-style:italic;color:var(--white);line-height:1.55;margin-bottom:1.5rem;font-weight:400}
+.test-cite{font-size:0.72rem;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.35);font-weight:600}
+
+/* FAQ */
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:2.5rem}
+.faq-item{background:var(--white);border:1px solid var(--gold-pale2);padding:1.8rem;transition:border-color 0.25s}
+.faq-item:hover{border-color:var(--gold)}
+.faq-q{font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:600;color:var(--ink);margin-bottom:0.7rem;line-height:1.3}
+.faq-a{font-size:0.83rem;color:var(--slate);line-height:1.68}
+
+/* CONTACT */
+.contact-layout{display:grid;grid-template-columns:1fr 1.1fr;gap:4.5rem;align-items:start}
+.contact-side{position:sticky;top:84px}
+.contact-side .h2{color:var(--white)}
+.contact-side .intro{font-size:0.91rem;color:rgba(255,255,255,0.46);line-height:1.82;margin-bottom:2rem;font-weight:300}
+.c-items{display:flex;flex-direction:column;gap:0.9rem}
+.c-item{display:flex;align-items:flex-start;gap:1rem;padding:1rem 1.2rem;background:rgba(184,134,11,0.05);border:1px solid rgba(184,134,11,0.16)}
+.c-icon{font-size:1rem;flex-shrink:0;margin-top:2px}
+.c-label{font-size:0.58rem;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.28);font-weight:600;margin-bottom:0.2rem}
+.c-val{font-size:0.88rem;color:rgba(255,255,255,0.78)}
+.c-val a{color:rgba(255,255,255,0.78);transition:color 0.2s}
+.c-val a:hover{color:var(--gold2)}
+.form-card{background:var(--white);padding:2.4rem}
+.form-card .fh{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:var(--ink);padding-bottom:1.2rem;border-bottom:1px solid var(--gold-pale2);margin-bottom:1.6rem}
+.fg{display:flex;flex-direction:column;gap:0.35rem;margin-bottom:1.1rem}
+.fg label{font-size:0.64rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--slate2);font-weight:600}
+.fg input,.fg select,.fg textarea{border:1px solid var(--gold-pale2);background:var(--cream);color:var(--ink);font-family:'Outfit',sans-serif;font-size:0.9rem;padding:0.82rem 1rem;outline:none;transition:border-color 0.22s;-webkit-appearance:none;width:100%}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--gold);background:var(--white)}
+.fg input::placeholder,.fg textarea::placeholder{color:var(--slate2);opacity:0.7}
+.fg textarea{resize:vertical;min-height:105px}
+.fg select option{background:var(--white)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+
+/* FOOTER */
+.footer-cta{background:var(--gold);padding:2.6rem 5vw;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1.4rem}
+.fcta-sub{font-size:0.62rem;letter-spacing:0.2em;text-transform:uppercase;color:rgba(26,18,8,0.5);font-weight:700;margin-bottom:0.35rem}
+.footer-cta .fh{font-family:'Cormorant Garamond',serif;font-size:clamp(1.3rem,2.5vw,1.9rem);font-weight:700;color:var(--ink);line-height:1.2}
+.fcta-btns{display:flex;gap:0.8rem;flex-wrap:wrap}
+footer{background:#100C05;border-top:1px solid rgba(184,134,11,0.1)}
+.footer-body{padding:3.5rem 5vw 0}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1.3fr;gap:2.5rem;margin-bottom:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(255,255,255,0.07)}
+.fbrand .nav-brand{display:inline-block;margin-bottom:0.9rem;font-size:1.4rem}
+.fbrand p{font-size:0.8rem;color:rgba(255,255,255,0.3);line-height:1.72}
+.fcol h5{font-size:0.6rem;letter-spacing:0.22em;text-transform:uppercase;color:var(--gold2);margin-bottom:1.1rem;font-weight:600}
+.fcol ul{list-style:none;display:flex;flex-direction:column;gap:0.5rem}
+.fcol ul li a{font-size:0.8rem;color:rgba(255,255,255,0.3);transition:color 0.2s}
+.fcol ul li a:hover{color:var(--gold2)}
+.fcol-note{font-size:0.77rem;color:rgba(255,255,255,0.26);line-height:1.65;margin-bottom:0.9rem}
+.clist{list-style:none;display:flex;flex-direction:column;gap:0.7rem}
+.clist li{font-size:0.79rem;color:rgba(255,255,255,0.32);display:flex;align-items:flex-start;gap:0.5rem;line-height:1.5}
+.clist a{color:rgba(255,255,255,0.32);transition:color 0.2s}
+.clist a:hover{color:var(--gold2)}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;padding:1.4rem 5vw;font-size:0.7rem;color:rgba(255,255,255,0.18);flex-wrap:wrap;gap:0.5rem}
+
+/* ANIMATIONS */
+@keyframes fadeIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.hero-eyebrow{animation:fadeIn 0.65s 0.1s both}
+.hero h1{animation:fadeIn 0.65s 0.25s both}
+.hero-body{animation:fadeIn 0.65s 0.4s both}
+.hero-btns{animation:fadeIn 0.65s 0.52s both}
+.hero-stats{animation:fadeIn 0.65s 0.64s both}
+.hero-panel{animation:fadeIn 0.65s 0.6s both}
+
+/* RESPONSIVE */
+@media(max-width:1200px){
+  .hero-inner{grid-template-columns:1fr 340px;gap:3rem}
+  .footer-grid{grid-template-columns:2fr 1fr 1fr 1fr;gap:2rem}
+  .zone-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:1024px){
+  .hero{padding:90px 5vw 70px}
+  .hero-inner{grid-template-columns:1fr}
+  .hero-panel{display:none}
+  .hero h1{font-size:clamp(2.4rem,5.5vw,3.6rem)}
+  .hero-body{max-width:100%}
+  .sec{padding:68px 5vw}
+  .two-col,.two-col-rev{grid-template-columns:1fr;gap:3rem}
+  .co-grid{grid-template-columns:1fr 1fr}
+  .contact-layout{grid-template-columns:1fr;gap:2.5rem}
+  .contact-side{position:static}
+  .footer-grid{grid-template-columns:1fr 1fr 1fr;gap:2rem}
+  .fbrand{grid-column:1/-1}
+}
+@media(max-width:768px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .hero{padding:84px 5vw 60px}
+  .hero h1{font-size:clamp(2rem,7vw,2.9rem)}
+  .hero-body{font-size:0.92rem}
+  .hero-btns{flex-direction:column;gap:0.75rem}
+  .hero-btns .btn{width:100%}
+  .sec{padding:56px 5vw}
+  .diff-cards{grid-template-columns:1fr}
+  .prop-grid{grid-template-columns:1fr}
+  .co-grid{grid-template-columns:1fr}
+  .zone-grid{grid-template-columns:1fr 1fr}
+  .faq-grid{grid-template-columns:1fr}
+  .mid-inner{flex-direction:column;align-items:flex-start}
+  .mid-btns{flex-direction:row;width:100%}
+  .mid-btns .btn{flex:1}
+  .form-row{grid-template-columns:1fr}
+  .form-card{padding:1.8rem}
+  .footer-cta{flex-direction:column;align-items:flex-start;gap:1.2rem}
+  .fcta-btns{flex-direction:column;width:100%}
+  .fcta-btns .btn{width:100%;justify-content:center}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.8rem}
+  .fbrand{grid-column:1/-1}
+  .footer-bottom{flex-direction:column;text-align:center;gap:0.4rem}
+}
+@media(max-width:480px){
+  .nav{padding:0 4vw}
+  .sec{padding:48px 4vw}
+  .hero{padding:80px 4vw 48px}
+  .hero h1{font-size:2rem}
+  .hstat .hn{font-size:1.5rem}
+  .zone-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .fbrand{grid-column:auto}
+  .fg input,.fg select,.fg textarea{font-size:16px}
+  .mid-btns{flex-direction:column}
+  .mid-btns .btn{width:100%}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <a class="nav-brand" href="#">Elegant <span>Properties</span></a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#properties">Properties</a></li>
+    <li><a href="#costs">Cost Guide</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="tel:+923214813092" class="nav-cta">
+      <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.121 1.532 5.853L.054 23.447a.5.5 0 0 0 .611.61l5.649-1.473A11.944 11.944 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.652-.51-5.17-1.4l-.36-.214-3.733.974.999-3.647-.235-.374A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+      <span>+92 321 4813092</span>
+    </a></li>
+  </ul>
+  <button class="hamburger" id="ham" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mob-overlay" id="mob">
+  <a href="#services" onclick="closeM()">Services</a>
+  <a href="#properties" onclick="closeM()">Properties</a>
+  <a href="#costs" onclick="closeM()">Cost Guide</a>
+  <a href="#faq" onclick="closeM()">FAQ</a>
+  <a href="#contact" onclick="closeM()">Contact</a>
+  <a href="tel:+923214813092" onclick="closeM()" class="mob-cta-btn">&#128222; +92 321 4813092</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-text">BUILD</div>
+  <div class="hero-line"></div>
+  <div class="hero-dots"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="hero-eyebrow">Pakistan&rsquo;s Best &middot; Lahore Real Estate &middot; DHA Specialists</div>
+      <h1>Pakistan&rsquo;s Best Lahore<br>Real Estate and<br><em>Construction Company</em></h1>
+      <p class="hero-body">If you&rsquo;re searching for the best construction company in DHA Lahore, <a href="https://elegantdha.com/house-for-sale-in-dha-lahore/">Elegant Properties</a> stands out as a leader in Lahore real estate. With years of hands-on experience building secure, modern homes in premium areas like DHA, we combine reliable construction with smart property dealings. In 2026, as DHA Lahore sees steady growth with 12&ndash;18% ROI in key phases like 9 Prism, our team helps families and investors turn plots into dream homes. Whether it&rsquo;s grey structure basics or full turnkey finishes, we deliver quality that lasts.</p>
+      <div class="hero-btns">
+        <a href="#services" class="btn btn-gold">Our Services</a>
+        <a href="#contact" class="btn btn-ghost-light">Free Consultation</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><span class="hn">100+</span><span class="hl">Projects Delivered</span></div>
+        <div class="hstat"><span class="hn">12&ndash;18%</span><span class="hl">ROI &middot; Phase 9 Prism</span></div>
+        <div class="hstat"><span class="hn">6&ndash;12%</span><span class="hl">Yearly Value Rise</span></div>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="panel-head">Our Construction Services Include</div>
+      <div class="svc-row"><div class="svc-icon">&#127959;</div><div><div class="svc-name">Grey structure builds</div><div class="svc-sub">For strong foundations</div></div></div>
+      <div class="svc-row"><div class="svc-icon">&#127968;</div><div><div class="svc-name">Turnkey solutions</div><div class="svc-sub">With premium finishes</div></div></div>
+      <div class="svc-row"><div class="svc-icon">&#9998;</div><div><div class="svc-name">Custom designs</div><div class="svc-sub">Modern or classic homes</div></div></div>
+      <div class="svc-row"><div class="svc-icon">&#128295;</div><div><div class="svc-name">Renovations and extensions</div><div class="svc-sub">In DHA and beyond</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ## Lahore Real Estate & Construction Company in DHA Lahore with Proven Excellence -->
+<section class="sec sec-cream2" id="services">
+  <div class="eyebrow">Lahore Real Estate &amp; Construction Company in DHA Lahore with Proven Excellence</div>
+  <h2 class="h2">Lahore Real Estate &amp; Construction Company in DHA Lahore with Proven Excellence</h2>
+  <p class="p">Elegant Properties isn&rsquo;t just another name in Lahore real estate&mdash;we&rsquo;re your go-to for end-to-end solutions in DHA Lahore. From plot selection to final handover, we handle everything with a focus on durability and design. As one of the top-rated firms, we&rsquo;ve completed over 100 projects in DHA Phases 5&ndash;9, earning our spot among the best construction companies in DHA Lahore. Our work aligns with 2026 trends, where property values are rising 6&ndash;12% yearly due to infrastructure boosts like new roads and parks.</p>
+
+  <!-- ### Welcome to Elegant Properties -->
+  <h3 class="h3">Welcome to Elegant Properties: Your Partner in Real Estate and Construction in Lahore</h3>
+  <p class="p">Step into a world where your vision meets expert execution. At Elegant Properties, we specialize in Lahore real estate and construction, serving affluent families, professionals, and NRPs who value security and style. Our DHA-focused services ensure every project fits the community&rsquo;s high standards.</p>
+
+  <!-- #### Our Construction Services Include: -->
+  <h4 class="h4">Our Construction Services Include:</h4>
+  <ul class="ul">
+    <li>Grey structure builds for strong foundations.</li>
+    <li>Turnkey solutions with premium finishes.</li>
+    <li>Custom designs for modern or classic homes.</li>
+    <li>Renovations and extensions in DHA and beyond.</li>
+  </ul>
+</section>
+
+<!-- ## Your Trusted Real Estate Company in Lahore + ## Why Choose Elegant Properties? -->
+<section class="sec sec-white">
+  <div class="two-col">
+    <div>
+      <div class="eyebrow">Your Trusted Real Estate Company in Lahore</div>
+      <h2 class="h2">Your Trusted Real Estate Company in Lahore</h2>
+      <p class="p">In a market full of options, Elegant Properties shines as a trusted real estate company in Lahore. We guide buyers through DHA&rsquo;s phases, where residential files are in high demand and commercial spots offer solid rental yields. Our listings include ready-to-move homes and investment plots, all backed by transparent deals.</p>
+
+      <h2 class="h2" style="margin-top:2rem">Why Choose Elegant Properties?</h2>
+      <p class="p">What sets us apart? Reliability, expertise, and client focus. Unlike others, we offer milestone-based payments, on-site supervision, and a track record of on-time delivery. Clients praise our attention to detail&mdash; from soil testing to final inspections. As the best construction company in DHA Lahore, we beat competitors like Glorious Builders or Syed Brothers by blending local knowledge with innovative tech.</p>
+
+      <div class="diff-cards">
+        <div class="diff-card">
+          <div class="dh">Quality Assurance</div>
+          <div class="dp">We use A-grade materials like branded cement and steel, ensuring structures last decades.</div>
+        </div>
+        <div class="diff-card">
+          <div class="dh">On-Time Delivery</div>
+          <div class="dp">Projects finish in 3&ndash;6 months, no delays.</div>
+        </div>
+        <div class="diff-card">
+          <div class="dh">Tailored Solutions</div>
+          <div class="dp">Custom plans to fit your budget and style.</div>
+        </div>
+        <div class="diff-card gold">
+          <div class="dh">Apna Ghar Elegant Homes Se Banwayen</div>
+          <div class="dp">Build your home with us&mdash;grey or turnkey, we make it simple and stress-free.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Cost Table -->
+    <div id="costs">
+      <div class="eyebrow" style="margin-bottom:1.2rem">Grey Structure Construction Cost Estimates 2026</div>
+      <div class="cost-wrap">
+        <div class="cost-head">
+          <div class="ch">Grey Structure Construction Cost Estimates 2026</div>
+          <div class="cs">As of February 2026, grey structure costs in Lahore average PKR 2,600&ndash;3,200 per sq ft</div>
+        </div>
+        <table>
+          <thead><tr><th>Plot Size</th><th>Approx. Cost (PKR)</th></tr></thead>
+          <tbody>
+            <tr><td>5 Marla</td><td>3.5&ndash;4.2 Million</td></tr>
+            <tr><td>10 Marla</td><td>6.5&ndash;7.8 Million</td></tr>
+            <tr><td>1 Kanal</td><td>10&ndash;12.5 Million</td></tr>
+          </tbody>
+        </table>
+        <div class="table-note">
+          <strong style="color:rgba(255,255,255,0.5)">Turnkey Construction Cost Estimates &mdash; Complete Finishing:</strong><br>
+          Full builds: PKR 5,800&ndash;8,800 per sq ft. For a 1 Kanal: PKR 32&ndash;48 Million total.
+        </div>
+        <div class="table-cta-row">
+          <span>Free estimate &mdash; 24-hour response</span>
+          <a href="tel:+923214813092" class="btn btn-gold" style="font-size:0.72rem;padding:0.7rem 1.3rem">&#128222; +92 321 4813092</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ## Looking for a Trusted Construction Company in DHA Lahore? -->
+<section class="sec sec-cream2">
+  <div class="eyebrow">Looking for a Trusted Construction Company in DHA Lahore?</div>
+  <h2 class="h2">Looking for a Trusted Construction Company in DHA Lahore?</h2>
+  <p class="p">Yes, you&rsquo;ve found it. Elegant Properties excels in DHA Lahore construction, handling everything from 5 Marla starters to 2 Kanal estates. We know the terrain&mdash;navigating approvals and site challenges to keep projects smooth.</p>
+
+  <!-- ### Who is the Best Construction Company in Lahore? -->
+  <h3 class="h3">Who is the Best Construction Company in Lahore?</h3>
+  <p class="p">Based on client feedback and project success, Elegant Properties tops the list. We&rsquo;re active in DHA, Bahria Town, and Lake City, delivering over 100 custom homes with zero compromises on quality. Competitors like Shelter Engineering or Goldtree are strong, but our all-in-one real estate and construction approach gives us the edge.</p>
+</section>
+
+<!-- ## Discover Our DHA Properties + Featured Listings -->
+<section class="sec sec-white" id="properties">
+  <div class="eyebrow">Discover Our DHA Properties</div>
+  <h2 class="h2">Discover Our DHA Properties</h2>
+  <p class="p">Explore our portfolio of houses for sale in DHA Lahore. From modern furnished options to renovated gems, each property is vetted for prime location and value.</p>
+
+  <h2 class="h2" style="margin-top:2.5rem">DHA Rahbar Phase 2 Lahore</h2>
+  <p class="p">Affordable yet upscale&mdash;Rahbar Phase 2 offers great entry points with plots seeing 15&ndash;20% growth potential in 2026.</p>
+
+  <h2 class="h2" style="margin-top:2rem">DHA Rahbar Phase 3 Lahore</h2>
+  <p class="p">Emerging hotspot with modern amenities; ideal for families seeking community vibes.</p>
+
+  <h2 class="h2" style="margin-top:2rem">Featured Properties and House for Sale in DHA Lahore</h2>
+  <p class="p">Here&rsquo;s a selection of our top listings:</p>
+
+  <div class="prop-grid">
+    <div class="prop-card"><div class="prop-top" data-sz="10M"><span class="prop-badge">10 Marla</span><h3>10-Marla Brand New Modern Furnished House for Sale | ELEGANT DHA</h3></div><div class="prop-body"><span class="prop-price">PKR 6.5&ndash;7.8 Crore</span><p class="prop-desc">Spacious 4-bed design with smart features.</p></div></div>
+    <div class="prop-card"><div class="prop-top" data-sz="1K"><span class="prop-badge">1 Kanal</span><h3>1-Kanal Brand New Aesthetic House | ELEGANT DHA</h3></div><div class="prop-body"><span class="prop-price">PKR 9.97&ndash;11.85 Crore</span><p class="prop-desc">Prestige living with pool and garden.</p></div></div>
+    <div class="prop-card"><div class="prop-top" data-sz="2K"><span class="prop-badge">2 Kanal</span><h3>Stunning 2 Kanal Modern &amp; Renovated House for Sale in DHA Lahore &ndash; Prime Location!</h3></div><div class="prop-body"><span class="prop-price">PKR 18&ndash;32.8 Crore</span><p class="prop-desc">Estate-style with gym.</p></div></div>
+    <div class="prop-card"><div class="prop-top" data-sz="2K"><span class="prop-badge">2 Kanal</span><h3>2 Kanal House for Sale in DHA Lahore</h3></div><div class="prop-body"><span class="prop-price">Contact for Details</span><p class="prop-desc">Luxury redefined.</p></div></div>
+    <div class="prop-card"><div class="prop-top" data-sz="1K"><span class="prop-badge">1 Kanal</span><h3>1 Kanal Brand New Modern Furnished House for Sale | ELEGANT DHA</h3></div><div class="prop-body"><span class="prop-price">Contact for Price</span><p class="prop-desc">Ready-to-move with high-end fittings.</p></div></div>
+    <div class="prop-card"><div class="prop-top" data-sz="1K"><span class="prop-badge">1 Kanal</span><h3>1 Kanal Brand New Furnished House for Sale | ELEGANT DHA</h3></div><div class="prop-body"><span class="prop-price">Contact for Price</span><p class="prop-desc">Family-focused layout.</p></div></div>
+    <div class="prop-card"><div class="prop-top" data-sz="1K"><span class="prop-badge">1 Kanal</span><h3>1 Kanal Brand New Modern Furnished House | ELEGANT DHA</h3></div><div class="prop-body"><span class="prop-price">Contact for Price</span><p class="prop-desc">Contemporary appeal.</p></div></div>
+    <div class="prop-card"><div class="prop-top" data-sz="1K"><span class="prop-badge">1 Kanal</span><h3>1-Kanal Brand New Semi-Classic Modern House | ELEGANT PROPERTIES</h3></div><div class="prop-body"><span class="prop-price">Contact for Price</span><p class="prop-desc">Blend of styles.</p></div></div>
+    <div class="prop-card"><div class="prop-top" data-sz="10M"><span class="prop-badge">10 Marla</span><h3>10 Marla Brand New Modern House for Sale</h3></div><div class="prop-body"><span class="prop-price">Contact for Price</span><p class="prop-desc">Budget-friendly modern.</p></div></div>
+    <div class="prop-card"><div class="prop-top" data-sz="10M"><span class="prop-badge">10 Marla</span><h3>10-Marla Brand New Modern Furnished House for Sale | ELEGANT DHA</h3></div><div class="prop-body"><span class="prop-price">Contact for Price</span><p class="prop-desc">Fully equipped.</p></div></div>
+    <div class="prop-card"><div class="prop-top" data-sz="1K"><span class="prop-badge">1 Kanal</span><h3>1-Kanal Brand New Aesthetic House | ELEGANT DHA</h3></div><div class="prop-body"><span class="prop-price">Contact for Price</span><p class="prop-desc">Artistic design.</p></div></div>
+    <div class="prop-card"><div class="prop-top" data-sz="1K"><span class="prop-badge">1 Kanal</span><h3>One Kanal House Sale in DHA Lahore</h3></div><div class="prop-body"><span class="prop-price">Contact for Price</span><p class="prop-desc">Prime block.</p></div></div>
+    <div class="prop-card"><div class="prop-top" data-sz="1K"><span class="prop-badge">1 Kanal</span><h3>1 Kanal Houses for Sale</h3></div><div class="prop-body"><span class="prop-price">Contact for Price</span><p class="prop-desc">Varied options.</p></div></div>
+    <div class="prop-card"><div class="prop-top" data-sz="1K"><span class="prop-badge">1 Kanal</span><h3>1 Kanal Houses for Purchase</h3></div><div class="prop-body"><span class="prop-price">Contact for Price</span><p class="prop-desc">Investment-ready.</p></div></div>
+  </div>
+  <div style="text-align:center;margin-top:2.5rem">
+    <a href="tel:+923214813092" class="btn btn-gold">&#128222; Call +92 321 4813092 for All Listings</a>
+  </div>
+</section>
+
+<!-- ## What Makes Us Different + Services -->
+<section class="sec sec-cream2">
+  <div class="eyebrow">What Makes Us Different from Other Construction Companies in Lahore?</div>
+  <h2 class="h2">What Makes Us Different from Other Construction Companies in Lahore?</h2>
+  <p class="p">Our edge? Proven results and client-first approach.</p>
+
+  <h2 class="h2" style="margin-top:2.5rem">Lahore Real Estate and Construction Services for Every Need</h2>
+  <p class="p">From sales to builds, we cover it all.</p>
+
+  <h3 class="h3">Property Sales in Lahore</h3>
+  <p class="p">Listings in DHA with quick closings.</p>
+
+  <h3 class="h3">Property Rentals in Lahore</h3>
+  <p class="p">High-yield options.</p>
+
+  <!-- #### Get in Touch with Elegant Properties Today! -->
+  <h4 class="h4">Get in Touch with Elegant Properties Today!</h4>
+  <p class="p">Call or WhatsApp for consultations.</p>
+  <div style="display:flex;gap:0.9rem;flex-wrap:wrap;margin-top:0.5rem">
+    <a href="tel:+923214813092" class="btn btn-gold">&#128222; +92 321 4813092</a>
+    <a href="mailto:info@elegantdha.com" class="btn btn-ghost-dark">&#9993; info@elegantdha.com</a>
+  </div>
+</section>
+
+<!-- ## Top Construction Companies in Lahore, DHA, and Bahria Town -->
+<section class="sec sec-white">
+  <div class="eyebrow">Top Construction Companies in Lahore, DHA, and Bahria Town</div>
+  <h2 class="h2">Top Construction Companies in Lahore, DHA, and Bahria Town</h2>
+  <p class="p">Elegant leads, with services in premium spots.</p>
+
+  <div class="co-grid">
+    <div class="co-card">
+      <span class="co-tag">DHA Lahore</span>
+      <div class="ch">Construction Companies in DHA Lahore</div>
+      <p class="cp">We top reviews for DHA expertise.</p>
+    </div>
+    <div class="co-card">
+      <span class="co-tag">Bahria Town</span>
+      <div class="ch">Construction Companies in Bahria Town Lahore</div>
+      <p class="cp">Expanding to Bahria for themed builds.</p>
+    </div>
+    <div class="co-card">
+      <span class="co-tag">Market Outlook</span>
+      <div class="ch">Lahore Real Estate Sector</div>
+      <p class="cp">Booms with 12% price hikes in 2026.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ## Building Your Vision -->
+<section class="sec sec-cream2">
+  <div class="eyebrow">Building Your Vision</div>
+  <h2 class="h2">Building Your Vision: Why Construction Companies in Lahore Matter</h2>
+  <p class="p">Reliable firms like us ensure safe, efficient builds amid rising costs.</p>
+
+  <h4 class="h4">Grey Structure Construction:</h4>
+  <p class="p">Foundation to roof basics.</p>
+
+  <h4 class="h4">Turnkey Construction:</h4>
+  <p class="p">Full finish, ready to live.</p>
+
+  <h3 class="h3">Plot-Based Construction Services in Lahore Tailored to Every Homeowner&rsquo;s Vision</h3>
+  <p class="p">Custom for your plot size.</p>
+
+  <div class="zone-grid">
+    <div class="zone-card">
+      <div class="zh">Bahria Town Construction Services</div>
+      <p class="zp">Theme park proximity builds.</p>
+    </div>
+    <div class="zone-card">
+      <div class="zh">Lake City Lahore Construction</div>
+      <p class="zp">Eco-friendly options.</p>
+    </div>
+    <div class="zone-card">
+      <div class="zh">We Build Across All Zones in Lahore &mdash; Any Size, Any Scope</div>
+      <p class="zp">From city center to suburbs.</p>
+    </div>
+    <div class="zone-card dark">
+      <div class="zh">We Know the Terrain</div>
+      <p class="zp">Local insights cut costs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ## Turnkey + Materials + Payment Plan -->
+<section class="sec sec-white">
+  <div class="two-col">
+    <div>
+      <div class="eyebrow">Turnkey &amp; Material Quality</div>
+      <h2 class="h2">Turnkey Construction Cost Estimates &mdash; Complete Finishing</h2>
+      <p class="p">Full builds: PKR 5,800&ndash;8,800 per sq ft. For a 1 Kanal: PKR 32&ndash;48 Million total.</p>
+
+      <h3 class="h3">Material Quality &mdash; What We Use (and Why It Matters)</h3>
+      <p class="p">Branded steel for strength, eco-cement for durability.</p>
+
+      <h3 class="h3">Material Selection Add-Ons (Optional)</h3>
+      <p class="p">Solar panels, smart wiring.</p>
+
+      <div class="mat-box" style="margin-top:1.5rem">
+        <div class="mh">What Makes a Construction Company Worth Hiring in Lahore?</div>
+        <p class="mp">Track record, transparency, warranties&mdash;like ours.</p>
+      </div>
+
+      <h3 class="h3">About Us</h3>
+      <p class="p">Elegant Properties: DHA specialists since 2010.</p>
+
+      <h4 class="h4">Quick Links</h4>
+      <ul class="ql">
+        <li>Properties</li>
+        <li>Services</li>
+        <li>Blog</li>
+      </ul>
+
+      <h4 class="h4" style="margin-top:1.5rem">DHA Lahore</h4>
+      <p class="p">Our core area.</p>
+    </div>
+
+    <!-- Payment Plan -->
+    <div class="payment-box">
+      <div class="pt">Payment Plan Model (Milestone Based)</div>
+      <p class="ps">30% upfront, rest on progress. Every rupee tied to verified site completion.</p>
+      <div class="milestones">
+        <div class="milestone"><div class="mpct">30%</div><div><div class="mlabel">Upfront</div><div class="mdesc">Project start &mdash; site prep &amp; foundation</div></div></div>
+        <div class="milestone"><div class="mpct">25%</div><div><div class="mlabel">Ground Floor Complete</div><div class="mdesc">Structure &amp; columns confirmed on site</div></div></div>
+        <div class="milestone"><div class="mpct">25%</div><div><div class="mlabel">Roof Slab Done</div><div class="mdesc">Full grey structure verified</div></div></div>
+        <div class="milestone"><div class="mpct">15%</div><div><div class="mlabel">Finishing Begins</div><div class="mdesc">Tiling, plumbing, electrical, joinery</div></div></div>
+        <div class="milestone"><div class="mpct">5%</div><div><div class="mlabel">Final Handover</div><div class="mdesc">Keys, docs &amp; walkthrough complete</div></div></div>
+      </div>
+      <div style="margin-top:1.8rem;padding-top:1.5rem;border-top:1px solid rgba(184,134,11,0.15)">
+        <p style="font-size:0.82rem;color:rgba(255,255,255,0.38);margin-bottom:1rem;line-height:1.6">Ready to start? Fill our inquiry form for a free quote.</p>
+        <a href="tel:+923214813092" class="btn btn-gold" style="width:100%;justify-content:center">&#128222; +92 321 4813092</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MID CTA — Get in Touch with Elegant Properties Today! -->
+<div class="mid-cta">
+  <div class="mid-inner">
+    <div>
+      <div class="mid-ey">Get in Touch with Elegant Properties Today!</div>
+      <div class="mh">Call or WhatsApp for Consultations</div>
+      <p class="mp">From sales to builds, we cover it all. Property sales in Lahore with quick closings &mdash; high-yield rental options.</p>
+    </div>
+    <div class="mid-btns">
+      <a href="tel:+923214813092" class="btn btn-dark">&#128222; +92 321 4813092</a>
+      <a href="mailto:info@elegantdha.com" class="btn btn-ghost-dark">&#9993; Email Us</a>
+    </div>
+  </div>
+</div>
+
+<!-- ## Elegant Properties Inquiry Form -->
+
+<!-- TESTIMONIALS -->
+<div class="testimonial">
+  <div class="test-inner">
+    <span class="test-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+    <p class="test-quote">&ldquo;Ahmed from Phase 6: &lsquo;Elegant made our build seamless&mdash;best decision!&rsquo;&rdquo;</p>
+    <span class="test-cite">Testimonials &mdash; Verified Client, DHA Phase 6</span>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section class="sec sec-cream" id="faq">
+  <div class="eyebrow">FAQ</div>
+  <h2 class="h2">FAQ</h2>
+
+  <div class="faq-grid">
+    <div class="faq-item">
+      <div class="faq-q">What is the cost of grey structure in DHA Lahore 2026?</div>
+      <div class="faq-a">Around PKR 2,600&ndash;3,200 per sq ft, varying by size and soil.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Is Elegant Properties the best construction company in DHA Lahore?</div>
+      <div class="faq-a">Yes, with 100+ projects and top client ratings.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">What are current Lahore real estate trends?</div>
+      <div class="faq-a">Rising values (6&ndash;12%), focus on Phase 9 Prism for 12&ndash;18% ROI.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">How long does turnkey construction take?</div>
+      <div class="faq-a">3&ndash;6 months for standard homes.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q">Do you offer financing advice?</div>
+      <div class="faq-a">Yes, we partner with banks for up to 80% loans.</div>
+    </div>
+    <div class="faq-item" style="background:var(--ink);border-color:rgba(184,134,11,0.2)">
+      <div class="faq-q" style="color:var(--white)">Ready to build or buy in DHA Lahore?</div>
+      <div class="faq-a" style="color:rgba(255,255,255,0.45);margin-bottom:1rem">Contact our DHA specialists for a free consultation and site estimate.</div>
+      <a href="tel:+923214813092" class="btn btn-gold" style="font-size:0.72rem;padding:0.7rem 1.3rem">&#128222; +92 321 4813092</a>
+    </div>
+  </div>
+</section>
+
+<!-- ## Elegant Properties Inquiry Form / Contact -->
+<section class="sec sec-dark" id="contact">
+  <div class="contact-layout">
+    <div class="contact-side">
+      <div class="eyebrow">Elegant Properties Inquiry Form</div>
+      <h2 class="h2" style="color:var(--white)">Elegant Properties Inquiry Form</h2>
+      <p class="intro">Ready to start? Fill our form for a free quote.</p>
+      <div class="c-items">
+        <div class="c-item">
+          <div class="c-icon">&#128205;</div>
+          <div><div class="c-label">Address</div><div class="c-val">92-D Commercial Broadway, DHA Phase 8, Lahore</div></div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon">&#128222;</div>
+          <div><div class="c-label">WhatsApp / Call</div><div class="c-val"><a href="tel:+923214813092">+92 321 4813092</a></div></div>
+        </div>
+        <div class="c-item">
+          <div class="c-icon">&#9993;</div>
+          <div><div class="c-label">Email</div><div class="c-val"><a href="mailto:info@elegantdha.com">info@elegantdha.com</a></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="form-card">
+      <div class="fh">Request a Free Quote</div>
+      <div class="form-row">
+        <div class="fg"><label>Full Name</label><input type="text" placeholder="Your name"></div>
+        <div class="fg"><label>Phone / WhatsApp</label><input type="text" placeholder="+92 ..."></div>
+      </div>
+      <div class="fg"><label>Email Address</label><input type="email" placeholder="you@example.com"></div>
+      <div class="form-row">
+        <div class="fg"><label>Service Needed</label>
+          <select><option value="">Select service</option><option>Grey Structure</option><option>Turnkey Construction</option><option>Custom Design</option><option>Renovation</option><option>Property Purchase</option><option>Property Sale</option></select>
+        </div>
+        <div class="fg"><label>Plot Size</label>
+          <select><option value="">Select size</option><option>5 Marla</option><option>10 Marla</option><option>1 Kanal</option><option>2 Kanal</option><option>4 Kanal</option><option>Other</option></select>
+        </div>
+      </div>
+      <div class="fg"><label>Requirements</label><textarea placeholder="Tell us about your project, location, budget, or any specific requirements..."></textarea></div>
+      <button class="btn btn-gold" style="width:100%;justify-content:center;font-size:0.84rem;padding:1rem;" onclick="alert('Thank you! Our specialist will contact you within 24 hours.')">Send Enquiry &rarr;</button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-cta">
+    <div>
+      <div class="fcta-sub">Get in Touch with Elegant Properties Today!</div>
+      <div class="fh">Call or WhatsApp for Consultations</div>
+    </div>
+    <div class="fcta-btns">
+      <a href="tel:+923214813092" class="btn btn-dark">&#128222; +92 321 4813092</a>
+      <a href="mailto:info@elegantdha.com" class="btn btn-ghost-dark">&#9993; info@elegantdha.com</a>
+    </div>
+  </div>
+  <div class="footer-body">
+    <div class="footer-grid">
+      <div class="fbrand">
+        <a class="nav-brand" href="#">Elegant <span>Properties</span></a>
+        <p>Elegant Properties: DHA specialists since 2010. Lahore&rsquo;s trusted partner for real estate sales and construction in DHA, Bahria Town, and Lake City.</p>
+      </div>
+      <div class="fcol">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="#">Properties</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h5>DHA Lahore</h5>
+        <ul>
+          <li><a href="#">Our Core Area</a></li>
+          <li><a href="#">Phase 9 Prism</a></li>
+          <li><a href="#">DHA Rahbar Phase 2</a></li>
+          <li><a href="#">DHA Rahbar Phase 3</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h5>Construction</h5>
+        <ul>
+          <li><a href="#">Grey Structure</a></li>
+          <li><a href="#">Turnkey Homes</a></li>
+          <li><a href="#">Custom Design</a></li>
+          <li><a href="#">Renovation</a></li>
+          <li><a href="#">Bahria Town</a></li>
+        </ul>
+      </div>
+      <div class="fcol">
+        <h5>Contact Us</h5>
+        <p class="fcol-note">Get in touch with Elegant Properties, your trusted partner for real estate and construction services.</p>
+        <ul class="clist">
+          <li>&#128205; <span>92-D Commercial Broadway, DHA Phase 8, Lahore</span></li>
+          <li>&#128222; <a href="tel:+923214813092">+92 321 4813092</a></li>
+          <li>&#9993; <a href="mailto:info@elegantdha.com">info@elegantdha.com</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2026 Elegant Properties &mdash; All Rights Reserved</span>
+    <span>92-D Commercial Broadway, DHA Phase 8, Lahore &middot; +92 321 4813092</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var ham=document.getElementById('ham'),mob=document.getElementById('mob');
+  ham.addEventListener('click',function(){
+    ham.classList.toggle('open');
+    mob.classList.toggle('open');
+    document.body.style.overflow=mob.classList.contains('open')?'hidden':'';
+  });
+  window.closeM=function(){
+    ham.classList.remove('open');mob.classList.remove('open');
+    document.body.style.overflow='';
+  };
+  window.addEventListener('resize',function(){if(window.innerWidth>768)window.closeM();});
+})();
+</script>
+</body>
+</html>
